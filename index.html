@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SchoolBase — Modules</title>
+  <style>
+    /* Basic reset + layout styling */
+    body {
+      font-family: 'Outfit', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: #fafafa;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .module-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+    .module-card img {
+      max-width: 80px;
+      margin-bottom: 15px;
+    }
+    .module-card h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    .module-card p {
+      font-size: 14px;
+      color: #555;
+    }
+    .module-card a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 8px 12px;
+      background-color: #0070f3;
+      color: white;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    footer p {
+      margin: 0;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/features">Features</a>
+      <a href="/modules">Modules</a>
+      <a href="/about">About</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Modules in SchoolBase</h1>
+    <div class="module-grid">
+      <div class="module-card">
+        <img src="https://via.placeholder.com/80" alt="Attendance Module" />
+        <h2>Attendance</h2>
+        <p>Track attendance using NFC for teachers and integrate with the web portal for real-time analysis.</p>
+        <a href="/modules/attendance">Learn more</a>
+      </div>
+      <div class="module-card">
+        <img src="https://via.placeholder.com/80" alt="Timetable Module" />
+        <h2>Timetable</h2>
+        <p>Manage and publish class schedules, teacher assignments, and subject periods.</p>
+        <a href="/modules/timetable">Learn more</a>
+      </div>
+      <div class="module-card">
+        <img src="https://via.placeholder.com/80" alt="Report Cards Module" />
+        <h2>Report Cards</h2>
+        <p>Enter grades, comment on student performance, and generate report cards per term.</p>
+        <a href="/modules/reports">Learn more</a>
+      </div>
+      <div class="module-card">
+        <img src="https://via.placeholder.com/80" alt="Notices Module" />
+        <h2>Notices</h2>
+        <p>Create and broadcast announcements to students, teachers, and parents.</p>
+        <a href="/modules/notices">Learn more</a>
+      </div>
+      <!-- Add more module cards as needed -->
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 SchoolBase • All rights reserved.</p>
+  </footer>
+</body>
+</html>
